@@ -5,6 +5,7 @@
 ![Purpose](https://img.shields.io/badge/purpose-demo-orange)
 ![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
 [![CI](https://github.com/cldv-yamamoto/variety-repo/actions/workflows/ci.yml/badge.svg)](https://github.com/cldv-yamamoto/variety-repo/actions/workflows/ci.yml)
+[![CodeQL Advanced](https://github.com/cldv-yamamoto/variety-repo/actions/workflows/codeql.yml/badge.svg)](https://github.com/cldv-yamamoto/variety-repo/actions/workflows/codeql.yml)
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)

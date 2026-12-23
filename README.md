@@ -30,7 +30,7 @@
 ![Perl](https://img.shields.io/badge/Perl-39457E?logo=perl&logoColor=white)
 ![Julia](https://img.shields.io/badge/Julia-9558B2?logo=julia&logoColor=white)
 
-デモ用の多言語サンプルコード集。各ディレクトリに 1 言語ずつ、短くて見栄えの良い例を複数置いています。
+デモ用の多言語サンプルコード集。各ディレクトリにそれぞれの言語を複数置いています。
 
 | 言語 | ファイル |
 |---|---|

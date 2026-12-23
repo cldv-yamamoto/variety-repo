@@ -1,0 +1,5 @@
+# ⚠ DEMO ONLY: すべてダミー値です(実在しない接続先・無効なトークン)。
+database:
+  connection_string: "Server=demo-db.example.invalid;Database=app;User Id=sa;Password=P@ssw0rd-DEMO-ONLY;"
+github:
+  token: "ghp_DEMODEMODEMODEMODEMODEMODEMODEMO0000"

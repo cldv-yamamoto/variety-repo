@@ -1,0 +1,12 @@
+node_modules/
+__pycache__/
+*.pyc
+target/
+build/
+dist/
+*.class
+*.o
+*.exe
+.DS_Store
+.vscode/
+.idea/

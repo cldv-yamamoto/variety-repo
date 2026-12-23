@@ -1,3 +1,5 @@
+package demo.coroutines
+
 import kotlinx.coroutines.*
 
 fun main() = runBlocking {

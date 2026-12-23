@@ -1,3 +1,5 @@
+package demo.sealedstate
+
 sealed interface UiState {
     data object Loading : UiState
     data class Success(val items: List<String>) : UiState

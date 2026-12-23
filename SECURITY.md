@@ -1,21 +1,9 @@
-# Security Policy
+# セキュリティポリシー
 
-## Supported Versions
+## 注意
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+`security-demo/` 配下には、デモ用に**意図的に脆弱なコードとダミーの資格情報**が含まれます。本番環境では使用しないでください。
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## 脆弱性の報告
 
-## Reporting a Vulnerability
-
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+それ以外の場所で問題を見つけた場合は、公開 Issue ではなく、リポジトリの **Security → Report a vulnerability** から非公開で報告してください。

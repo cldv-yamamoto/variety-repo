@@ -1,0 +1,13 @@
+plugins {
+    java
+}
+
+java {
+    toolchain { languageVersion = JavaLanguageVersion.of(21) }
+}
+
+sourceSets {
+    main { java.setSrcDirs(listOf(".")) }
+}
+
+tasks.withType<JavaCompile> { exclude("build/**") }
